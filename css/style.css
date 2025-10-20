@@ -1,0 +1,567 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: "Montserrat", sans-serif;
+    font-family: "Poppins", sans-serif;
+    list-style: none;
+    text-decoration: none;
+    transition: all 0.3s ease-in;
+}
+
+body, p {
+    font-family: "Poppins", sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Montserrat", sans-serif;
+}
+
+.container {
+    width: 75%;
+}
+
+
+
+
+/*!===================== section heading style   =========================== */
+.sec-header {
+    position: relative;
+}
+
+.sec-header h3 {
+    font-weight: 900;
+    position: relative;
+}
+
+.effect {
+    width: 200px;
+    height: 20px;
+    border: 4px dotted #E8E8E8;
+    position: absolute;
+    bottom: 60px;
+    left: 41%;
+}
+
+/* .sec-header h3::after
+{
+    content: "";
+    width: 100px;
+    height: 1px;
+    border:3px dotted black;
+    position: absolute;
+    top:28px;
+    left: 59%;
+} */
+
+/*!===================== header section start ============================ */
+.header {
+    background: linear-gradient(rgba(0, 0, 0, 0.6)), url(../images/bg.jpg);
+    background-position: top center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.navbar-brand {
+    letter-spacing: 1.5px;
+}
+
+.navbar {
+    --bs-navbar-color: white;
+    --bs-navbar-hover-color: white;
+    --bs-navbar-active-color: white;
+    font-size: 14px;
+
+}
+
+.nav-link {
+    position: relative;
+    display: inline-block;
+    width: fit-content;
+}
+
+.navbar-nav .nav-item .nav-link::after {
+    content: "";
+    background-color: transparent;
+    width: 0px;
+    height: 2px;
+    position: absolute;
+    bottom: 3px;
+    left: 7px;
+    transition: all 0.4s ease-in;
+
+}
+
+.navbar-nav .nav-item .nav-link.active::after {
+    width: 80%;
+    background-color: black;
+
+}
+
+.navbar-nav .nav-item .nav-link:hover::after {
+    width: 80%;
+}
+
+.navbar-toggler-icon {
+    background-color: #fff;
+}
+
+.social i {
+    color: white;
+    background-color: black;
+    border: 1px solid black;
+    font-size: 12px;
+    display: inline-block;
+    padding: 10px;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+
+/*!===================== header section end ================================*/
+/*!===================== About section start ============================== */
+.about-head h3 {
+    color: #343434;
+    font-size: 30px;
+    font-weight: 800;
+
+}
+
+.about-head p {
+    font-size: 14px;
+    letter-spacing: 1.5px;
+}
+
+p.description {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+.progress, .progress-stacked {
+    --bs-progress-height: 1.4rem;
+    --bs-progress-font-size: 0.75rem;
+    --bs-progress-bg: var(--bs-secondary-bg);
+    --bs-progress-border-radius: var(--bs-border-radius);
+    --bs-progress-box-shadow: var(--bs-box-shadow-inset);
+    --bs-progress-bar-color: #fff;
+    --bs-progress-bar-bg: black;
+}
+
+
+.button a {
+    padding: 8px 30px;
+    font-size: 14px;
+
+}
+
+.button a.download {
+    background-color: black;
+    color: white;
+    border: 1px solid black;
+}
+
+.button a.download:hover {
+    background-color: rgb(255, 255, 255);
+    color: black;
+    border: 1px solid black;
+}
+
+.button a.contact {
+    background-color: rgb(255, 255, 255);
+    color: black;
+    border: 1px solid black;
+}
+
+.button a.contact:hover {
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    border: 1px solid black;
+}
+
+/*!===================== About section end =================================*/
+
+/*!===================== services section start  ===========================*/
+
+.services {
+    background-color: #F7F7F7;
+}
+
+.ser-card i {
+
+    background-color: #F7F7F7;
+}
+
+.ser-card h5 {
+    font-weight: 800;
+    font-size: 18px;
+}
+
+.ser-card p {
+    font-size: 14px;
+}
+
+.ser-card:hover i {
+    color: white;
+    background-color: black;
+}
+
+/*!===================== services section end  ==============================*/
+/*!===================== portfolio section start  ===========================*/
+
+.port-card {
+    position: relative;
+}
+
+.nav-pills .nav-link.active, .nav-pills .show>.nav-link {
+    color: black;
+    background-color: transparent;
+    text-decoration: underline;
+}
+
+
+
+.nav-pills .nav-link {
+    color: black;
+}
+
+
+.layer {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 4px;
+}
+.inner {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(255, 255, 255, 0.9);
+    opacity: 0;
+
+}
+
+.layer-heading h6 {
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    font-weight: 800;
+}
+
+.layer-icons i {
+    background-color: black;
+    color: white;
+    border: 1px solid black;
+    padding-inline: 6px;
+    padding-block: 2px;
+    border-radius: 50%;
+}
+
+.layer-icons i:hover {
+    background-color: white;
+    border: 1px solid black;
+    color: black;
+}
+
+
+
+.port-card:hover .inner {
+    opacity: 1;
+
+}
+/*!===================== portfolio section end  ===========================*/
+
+/* !====================== client section start ===========================*/
+.client {
+    background-color: #F7F7F7;
+}
+
+.sec-header h3.after-eff {
+    position: relative;
+}
+
+.dotted {
+    width: 280px;
+    height: 20px;
+    border: 4px dotted #E8E8E8;
+    position: absolute;
+    bottom: 25px;
+    left: 41%;
+}
+.carousel-item img {
+    width: 90px;
+
+}
+
+.carousel-indicators [data-bs-target] {
+    width: 8px;
+    height: 8px;
+    background-color: #869791;
+    border-radius: 50%;
+}
+
+
+.client h5 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #343434;
+}
+
+p.desc {
+    font-weight: 600;
+    color: #888888;
+    font-size: 14px;
+}
+
+p.img-desc {
+    color: #748182;
+    font-size: 15px;
+    list-style: 1.7;
+}
+
+/* !======================== client section end ===========================*/
+
+/*!===================== counter section start  ===========================*/
+
+.count-card i {
+    color: #343434;
+    font-size: 30px;
+}
+
+.count-card h5 {
+    color: #343434;
+    font-size: 30px;
+    font-weight: 900;
+
+}
+
+.count-card p {
+    color: #748182;
+    font-size: 15px;
+    font-weight: 600;
+
+}
+/*!===================== counter section end  ===========================*/
+
+/*!==================== team section start ============================ */
+.team {
+    background-color: #F7F7F7;
+}
+
+.team-image {
+    position: relative;
+    overflow: hidden;
+
+}
+
+.team-layer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    padding: 4px;
+
+}
+
+.team-layer .team-inner {
+    background-color: rgba(255, 255, 255, 0.95);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+}
+
+.social-icons i {
+    color: white;
+    background-color: black;
+    border: 1px solid black;
+    font-size: 20px;
+    display: inline-block;
+    padding: 10px;
+    border-radius: 50%;
+    margin-right: 5px;
+    transform: rotateY(180deg);
+}
+
+.caption {
+    background-color: #5B5B5B;
+}
+
+.caption h4 {
+
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.caption h5 {
+
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.social-icons i:hover {
+    background-color: white;
+    border: 1px solid black;
+    color: black;
+}
+
+.team-card:hover .team-inner {
+    transform: rotateY(180deg) scale(1, 1);
+    opacity: 1;
+}
+
+.team-image:hover>img {
+    transform: scale(1.2);
+}
+
+/*!==================== team section end ============================ */
+
+/*!==================== contact section start ========================*/
+.contact-card i {
+    padding: 16px;
+    background-color: #F4F4F4;
+}
+
+.contact-card i:hover {
+    background-color: #000000;
+    color: white;
+}
+
+.contact-card h5 {
+    color: #343434;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.contact-card p {
+    color: #748182;
+    font-size: 15px;
+}
+
+.form-input input,
+.form-input textarea {
+    background-color: #F4F4F4;
+}
+
+
+.form-control:focus {
+    color: var(--bs-body-color);
+    background-color: #F4F4F4;
+    outline: 0;
+    box-shadow: 0 0 0 .25rem rgba(255, 255, 255, 0.25);
+}
+
+.button a {
+    padding: 8px 30px;
+    font-size: 14px;
+
+}
+
+.button a.submit {
+    background-color: black;
+    color: white;
+    border: 1px solid black;
+}
+
+.button a.submit:hover {
+    background-color: rgb(255, 255, 255);
+    color: black;
+    border: 1px solid black;
+}
+/*!==================== contact section end ========================*/
+
+/* !=================== footer section start =======================*/
+.footer {
+    background-color: #1C1C1C;
+}
+
+.footer p {
+    color: #748182;
+    font-size: 13px;
+}
+/* !=================== footer section start =======================*/
+
+
+
+
+
+
+
+
+
+
+/*!===================== media query for small screen ==================*/
+
+@media (max-width: 800px) {
+    .container {
+        width: 95%;
+    }
+
+    .sec-header h3 {
+
+        position: relative;
+    }
+
+    .effect {
+        width: 180px;
+        height: 20px;
+        border: 4spx dotted #E8E8E8;
+        position: absolute;
+        bottom: 55px;
+        left: 33%;
+    }
+
+
+    .sec-header h3.after-eff {
+        position: relative;
+    }
+
+    .dotted {
+        width: 230px;
+        height: 20px;
+        border: 4px dotted #E8E8E8;
+        position: absolute;
+        bottom: 25px;
+        left: 34%;
+    }
+}
+
+@media (max-width:1024px) {
+    .container {
+        width: 90%;
+    }
+
+    .sec-header h3 {
+
+        position: relative;
+    }
+
+    .effect {
+        width: 180px;
+        height: 20px;
+        border: 4spx dotted #E8E8E8;
+        position: absolute;
+        bottom: 57px;
+        left: 37%;
+    }
+
+
+    .sec-header h3.after-eff {
+        position: relative;
+    }
+
+    .dotted {
+        width: 230px;
+        height: 20px;
+        border: 4px dotted #E8E8E8;
+        position: absolute;
+        bottom: 25px;
+        left: 36%;
+    }
+}
